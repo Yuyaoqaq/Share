@@ -1,0 +1,423 @@
+.footer{
+    position: fixed;
+    z-index: 999;
+    bottom: 0;
+    left: 0;
+    width: 100%;
+    height: 16vw;
+    background-color: white;
+}
+.footer-list{
+    height:100%;
+}
+.footer-list ul{
+    display: flex;
+    height: 100%;
+    align-items:center;
+}
+.footer-list ul li{
+    flex:1;
+    text-align: center;
+    font-weight: bold;
+    color: #999;
+}
+.footer-list ul li:nth-child(2):active {
+  font-size: 6.4vw;
+  color: black;
+}
+.active{
+    i{
+    font-size:6.4vw;
+    color: black;
+    }
+}   
+.layouot{
+    overflow:hidden;
+}
+.header{
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 16vw;
+    background-color: white;
+    z-index: 998;
+}
+.header-list{
+    height: 100%;
+    width: 100%;
+    display: flex;
+    align-items:center;
+}
+.header-logo img{
+    margin-top: 1.333vw;
+    height: 12.8vw;
+}
+.header-input {
+    width: 53.333vw;
+    height: 11.2vw;
+    margin-right:2.667vw;
+    input{
+        width: 100%;
+        height: 100%;
+        background-color: #F7F8FA;
+        border:0;
+        border-radius: 26.4vw;
+        padding-left:2.667vw;
+    }
+    button{
+        position: absolute;
+        right: 18.667vw;
+        top: 51%;
+        transform: translateY(-50%);
+        border:0;
+        background:0;
+        color:#5c5c5c;
+    }
+}   
+.header-right{
+    a{
+        color: black;
+    }
+    margin-top: 0.8vw;
+    margin-left:4.533vw;
+    i{
+        font-size: 5.333vw;
+        font-weight:bold;
+    }
+}
+.channel-container ul{
+    height: 100%;
+    width: 100%;
+    display: flex;
+    align-items:center;
+    white-space: nowrap;
+    overflow-x:scroll;
+}
+.channel-container ul li{
+    flex: none;
+    width: 16%;
+    text-align: center;
+    
+    color: #666;
+    padding: 2.667vw 0;
+}
+.channel-container ::-webkit-scrollbar {
+    display: none;
+}
+.channel-container .selected{
+    color: black;
+    font-weight: bold;
+}
+.content-img img{
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    border-radius: 1.333vw;
+}
+.content-title{
+    font-weight:600;
+    margin: 0 2.667vw;
+    display: -webkit-box;
+    -webkit-box-orient:vertical;
+    -webkit-line-clamp:2;
+    text-overflow: ellipsis;
+    overflow:hidden;
+}
+.content-info{
+    margin: 2.667vw 2.667vw;
+    display:flex;
+    align-items:center;
+    img{
+        width: 5.333vw;
+        height: 5.333vw;
+        object-fit: cover;
+        border-radius: 50%;
+    }
+}
+.info-name{
+    margin-left: 1.333vw;
+    font-size: 2.667vw;
+    letter-spacing: 0.267vw;
+    color: #666;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    flex:1
+}
+.aixin{
+    display:flex;
+    align-items: center;
+    text-align: center;
+    color: #666;
+    span{
+        margin-left: 1.333vw;
+        font-size: 3.467vw;
+    }
+    i{
+        font-size: 4.533vw;
+    }
+}
+/* .content-container ul{
+    display: flex;
+    flex-wrap: wrap;
+    gap: 5px;
+    li{
+        width: 48%;
+    }
+} */
+ .content-container {
+  padding: 0 1.333vw;
+}
+
+.waterfall-list {
+  padding: 0;
+  .van-list__finished-text {
+    padding: 2vw 0;
+    text-align: center;
+  }
+}
+
+/* 双列容器：并排显示 */
+.waterfall-columns {
+  display: flex;
+  gap: 1.333vw; /* 列间距 */
+   min-height: calc(100vh - 100px);
+}
+
+/* 单列样式：宽度等分 */
+.waterfall-column {
+  flex: 1;
+}
+
+/* 列表项样式 */
+.waterfall-item {
+  margin-bottom: 1.333vw;
+  background: #fff;
+  border-radius: 0.8vw;
+  overflow: hidden;
+}
+ .detail-img{
+    width: 100%;
+    height: 146.667vw;
+    background-color: white;
+    text-align: center;
+    overflow: hidden;
+    img{
+        width: 100%;
+        height: 100%;
+        object-fit: contain;
+        border-radius: 1.333vw;
+    }
+ }
+
+ .detail-title{
+    font-weight:550;
+    font-size:4.8vw;
+    margin: 2.667vw 2.667vw;
+    word-break: break-all;
+    letter-spacing: 0.533vw;
+ }
+ .detail-info{
+    font-size:4.267vw;
+    margin:0 2.667vw;
+    word-break: break-all;
+    line-height: 1.6;
+    letter-spacing: 0.267vw;
+ }
+ .pop-parent{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    height: 100%;
+ }
+ .pop-child{
+    width: 100%;
+    flex:1;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-bottom: 5px solid #F7F8FA;
+    font-size: 4.267vw;
+ }
+ .my{
+    width: 100%;
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+ }
+.my-top {
+    box-sizing: border-box;
+    display: flex;
+    flex-direction: column;
+    gap:2px;
+    padding:5px 2.667vw;
+    width: 100%;
+    flex: 3;
+    position: relative; /* 作为伪元素的定位参考 */
+    /* 背景图放在元素本身，作为底层 */
+    background-image: url('@/assets/images/5.jpg');
+    background-size: cover;
+    background-position: center;
+    min-height: 200px; /* 必须设高度，否则元素可能为空 */
+}
+.my-icon{
+    margin-top: 15.001px;
+    position: relative;
+    width: 100%;
+    flex:2;
+    i{
+        font-size: 24.001px;
+        color: white;
+    }
+    z-index: 2;
+}
+.my-sign{
+    width: 100%;
+    flex:2;
+    font-size: 13.001px;
+    color: white;
+    z-index: 2;
+}
+
+/* 用伪元素做灰色遮罩层（中层） */
+.my-top::after {
+    content: ""; /* 伪元素必填 */
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+        background: linear-gradient(to bottom, 
+        rgba(178, 175, 175, 0.2),  /* 顶部：浅灰色+低透明度 */
+        rgba(178, 175, 175, 0.8)   /* 底部：深灰色+高透明度 */
+    ); /* 灰色+透明度，实现遮罩 */
+    z-index: 1; /* 遮罩层在背景图上层 */
+    pointer-events: none; /* 不影响元素内交互（可选） */
+}
+.myinfo-container{
+    flex:4;
+    position: relative;
+    z-index: 2;
+    width: 100%;
+    height: 100%;
+    display: flex;
+    align-items: center;
+    gap:20px;
+    .myinfo2{
+        flex:3;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: flex-start;
+        gap:10px;
+        .top-name{
+            width: 100%;
+            font-size: 4.267vw;
+            font-weight: bold;
+            color: white;
+        }
+        .top-info{
+            width: 100%;
+            font-size: 3.467vw;
+            color: rgb(228, 225, 225);
+        }
+    }
+}
+ .top-avator{
+    flex:1;
+    img{
+        width: 100px;
+        height: 100px;
+        object-fit: cover;
+        border-radius: 50%;
+        border: 1px solid white;
+    }
+}
+ .my-bottom{
+    width:100%;
+    flex:4;
+ }
+ .release{
+    display: flex;
+    flex-direction: column;
+    width: 100%;
+    box-sizing: border-box
+ }
+ .release-btn{
+    flex:1;
+    box-sizing: border-box;
+    padding:0 10px;
+    width: 100%;
+    display: flex;
+    gap:10px;
+    align-items: center;
+    justify-content: center;
+       .van-button:nth-child(1){
+        flex:1;
+        height: 35px;
+        letter-spacing: 1px;
+    }
+     .van-button:nth-child(2){
+        flex:3;
+        height: 35px;
+        font-weight: bold;
+        letter-spacing: 1px;
+    }
+ }
+ .release-title{
+    margin-top:30px;
+    margin-left: 10px;
+    margin-right: 10px;
+ }
+ .release-info{
+    margin-left: 10px;
+    margin-right: 10px;
+ }
+
+.release-title{
+    .van-field__control{
+    letter-spacing:2px;
+ }
+.van-cell__value {
+    display: flex;
+    div:nth-child(1){
+        width: 10px;
+        flex: 50;
+    }
+    div:nth-child(2){
+        flex: 1;
+    }
+ }
+.van-field__word-limit{
+    letter-spacing: 2px;
+ }
+}
+.van-picker__confirm {
+    color: #1989FB;
+}
+.sign-field{
+   .van-field__control{
+    letter-spacing:2px;
+     /* 关键：文字透明 + 背景裁剪为文字 */
+    color: transparent;
+    background-clip: text;
+    -webkit-background-clip: text; /* 兼容webkit内核 */
+    /* 渐变背景（可自定义颜色和方向） */
+    background-image: linear-gradient(to right, #ECD166, #FF8A00);
+ }
+}
+.van-uploader__input{
+    width:97.6vw;
+    height:12.8vw;
+    position: absolute;
+    top: 0;
+    left: 0;
+    transform: translate(-42%, -28%);
+}
+/* 仅针对验证码 Toast 的样式 */
+.custom-code-toast {
+  width: 170px !important; /* 验证码提示的专属宽度 */
+  font-size: 16px !important; /* 可选：放大字体 */
+}
+ 
