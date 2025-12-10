@@ -1,4 +1,4 @@
-# phone_store
+# Share
 
 ## Project setup
 ```
